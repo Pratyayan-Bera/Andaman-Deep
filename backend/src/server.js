@@ -1,8 +1,16 @@
-const express=require('express');
 require('dotenv').config();
+const express=require('express');
+const connectDB = require('./config/db');
+const testimonyRoute=require('./routes/testimony')
+
+
 const app=express();
+app.use(express.json());
 
+app.use('/testimony',testimonyRoute);
 
-app.listen(process.env.PORT,()=>{
-    console.log("the server is running");
+connectDB().then(()=>{
+    app.listen(process.env.PORT,async()=>{
+        console.log("the server is running");
+    });
 })
