@@ -98,8 +98,8 @@ const DestinationDetail = () => {
                 <Star className="h-5 w-5 text-amber-400 fill-current" />
                 <span>{destination.rating}</span>
               </div>
-              <div className="text-2xl font-bold text-teal-400">
-                {destination.price}
+              <div className="text-lg font-medium text-teal-400">
+                Custom Pricing Based on Your Plan
               </div>
             </div>
           </div>
@@ -238,7 +238,7 @@ const DestinationDetail = () => {
               <div className="bg-gradient-to-br from-teal-600 to-cyan-700 rounded-2xl p-6 text-white">
                 <h3 className="text-xl font-bold mb-2">Ready to Explore?</h3>
                 <p className="text-white/90 mb-4">Book your {destination.shortName} adventure today!</p>
-                <div className="text-2xl font-bold mb-4">{destination.price}</div>
+                <div className="text-lg font-medium mb-4 text-white/90">Prices calculated according to your plan</div>
                 <button 
                   onClick={handleBookNow}
                   className="w-full bg-white text-teal-600 font-semibold py-3 rounded-lg hover:bg-gray-100 transition-colors duration-200"
@@ -383,7 +383,7 @@ const DestinationDetail = () => {
             {/* Booking CTA */}
             <div className="mt-12 bg-gradient-to-br from-teal-600 to-cyan-700 rounded-2xl p-8 text-center text-white">
               <h3 className="text-2xl font-bold mb-4">Ready for Your {destination.shortName} Adventure?</h3>
-              <p className="text-xl text-white/90 mb-6">Starting from {destination.price} per person</p>
+              <p className="text-xl text-white/90 mb-6">Prices calculated according to your plan and preferences</p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <button 
                   onClick={handleBookNow}

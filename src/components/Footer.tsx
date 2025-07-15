@@ -9,11 +9,11 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <Anchor className="h-8 w-8 text-teal-400" />
-              <span className="text-2xl font-bold">Deep Tour & Travels</span>
+              <span className="text-2xl font-bold">Deep Tour And Travels</span>
             </div>
             <p className="text-gray-400 leading-relaxed">
               Your trusted partner for exploring the pristine beauty of Andaman & Nicobar Islands. 
-              Creating unforgettable island memories since 2016.
+              Creating unforgettable island memories since 2005.
             </p>
             <div className="flex space-x-4">
               <Facebook className="h-6 w-6 text-gray-400 hover:text-teal-400 cursor-pointer transition-colors duration-200" />

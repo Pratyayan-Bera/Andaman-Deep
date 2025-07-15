@@ -53,7 +53,7 @@ const Header = () => {
           >
             <Anchor className={`h-8 w-8 ${isScrolled ? 'text-teal-600' : 'text-white'}`} />
             <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
-              Deep Tour & Travels
+              Deep Tour And Travels
             </span>
           </button>
 

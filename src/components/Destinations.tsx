@@ -77,7 +77,10 @@ const Destinations = () => {
                     <Clock className="h-4 w-4" />
                     <span className="text-sm">{destination.duration}</span>
                   </div>
-                  <span className="text-2xl font-bold text-teal-600">{destination.price}</span>
+                  <div className="text-right">
+                    <div className="text-sm font-semibold text-teal-600">Custom Pricing</div>
+                    <div className="text-xs text-gray-500">Based on your plan</div>
+                  </div>
                 </div>
 
                 <div className="flex space-x-2">

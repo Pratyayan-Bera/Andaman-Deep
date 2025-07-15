@@ -3,7 +3,6 @@ export interface Destination {
   name: string;
   shortName: string;
   image: string;
-  price: string;
   duration: string;
   rating: number;
   description: string;
@@ -36,7 +35,7 @@ export const destinations: Destination[] = [
     name: 'Havelock Island (Swaraj Dweep)',
     shortName: 'Havelock Island',
     image: 'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=800',
-    price: 'From ₹15,999',
+    //price: 'From ₹15,999',
     duration: '4 days',
     rating: 4.9,
     description: 'Famous for Radhanagar Beach, pristine waters, and world-class scuba diving.',
@@ -69,7 +68,7 @@ export const destinations: Destination[] = [
       'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+    videoUrl: 'https://www.youtube.com/embed/aq8UpXPo054?si=f07yG9xYiPNv3sRT&amp',
     facts: {
       area: '113.93 sq km',
       population: '5,354',
@@ -142,7 +141,7 @@ export const destinations: Destination[] = [
     name: 'Neil Island (Shaheed Dweep)',
     shortName: 'Neil Island',
     image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
-    price: 'From ₹12,999',
+    //price: 'From ₹12,999',
     duration: '3 days',
     rating: 4.8,
     description: 'Coral reefs, natural rock formations, and peaceful beaches perfect for relaxation.',
@@ -173,7 +172,7 @@ export const destinations: Destination[] = [
       'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+    videoUrl: 'https://www.youtube.com/embed/No3aOPjgYRg?si=imfhZdVy7ly3P12O&amp',
     facts: {
       area: '18.9 sq km',
       population: '2,868',
@@ -234,7 +233,7 @@ export const destinations: Destination[] = [
     name: 'Port Blair',
     shortName: 'Port Blair',
     image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
-    price: 'From ₹8,999',
+    //price: 'From ₹8,999',
     duration: '2 days',
     rating: 4.6,
     description: 'Historic Cellular Jail, Corbyn\'s Cove Beach, and gateway to the islands.',
@@ -265,7 +264,7 @@ export const destinations: Destination[] = [
       'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+    videoUrl: 'https://www.youtube.com/embed/1ThR9JmkFKM?si=q3N6-c2n2a1QY_nT&amp',
     facts: {
       area: '6.84 sq km',
       population: '140,572',
@@ -315,7 +314,7 @@ export const destinations: Destination[] = [
     name: 'Ross Island',
     shortName: 'Ross Island',
     image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
-    price: 'From ₹6,999',
+    //price: 'From ₹6,999',
     duration: '1 day',
     rating: 4.5,
     description: 'British colonial ruins, deer park, and panoramic views of the harbor.',
@@ -344,7 +343,7 @@ export const destinations: Destination[] = [
       'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+    videoUrl: 'https://www.youtube.com/embed/N6EABIST-0o?si=JULQZF30b6gDiEh9',
     facts: {
       area: '1.24 sq km',
       population: 'Uninhabited (Historical Site)',
@@ -385,7 +384,7 @@ export const destinations: Destination[] = [
     name: 'Baratang Island',
     shortName: 'Baratang Island',
     image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
-    price: 'From ₹10,999',
+    //price: 'From ₹10,999',
     duration: '2 days',
     rating: 4.7,
     description: 'Limestone caves, mud volcanoes, and mangrove creeks adventure.',
@@ -416,7 +415,7 @@ export const destinations: Destination[] = [
       'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+    videoUrl: 'https://www.youtube.com/embed/6tQ9OAiKNQY?si=0Ho2TnlelZzPo0Jl&amp',
     facts: {
       area: '238 sq km',
       population: '7,000 (approx)',
@@ -468,7 +467,7 @@ export const destinations: Destination[] = [
     name: 'Diglipur & North Andaman',
     shortName: 'Diglipur',
     image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
-    price: 'From ₹18,999',
+    //price: 'From ₹18,999',
     duration: '5 days',
     rating: 4.8,
     description: 'Turtle nesting beaches, Alfred Caves, and untouched natural beauty.',
@@ -500,7 +499,7 @@ export const destinations: Destination[] = [
       'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
       'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200'
     ],
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+    videoUrl: 'https://www.youtube.com/embed/SMvMGvEdzyc?si=Nf7ZuM3CqExAUAfj',
     facts: {
       area: '884 sq km',
       population: '42,000',

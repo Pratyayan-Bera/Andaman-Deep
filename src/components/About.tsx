@@ -4,7 +4,7 @@ import { Award, Users, Globe, Heart } from 'lucide-react';
 const stats = [
   { icon: Users, number: '10,000+', label: 'Island Travelers' },
   { icon: Globe, number: '50+', label: 'Islands Covered' },
-  { icon: Award, number: '8+', label: 'Years Experience' },
+  { icon: Award, number: '20+', label: 'Years Experience' },
   { icon: Heart, number: '98%', label: 'Satisfaction Rate' }
 ];
 
@@ -20,7 +20,7 @@ const About = () => {
             
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
               Deep Tour and Travels has been the leading specialist in Andaman & Nicobar Islands 
-              tourism for over 8 years. We know every beach, every coral reef, and every hidden 
+              tourism for over 20 years. We know every beach, every coral reef, and every hidden 
               gem across these pristine islands.
             </p>
             

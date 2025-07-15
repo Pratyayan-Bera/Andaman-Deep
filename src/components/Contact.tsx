@@ -4,20 +4,20 @@ import { Phone, Mail, MapPin, Clock, ArrowRight, MessageCircle, Facebook, Info }
 
 const Contact = () => {
   const handleWhatsAppClick = () => {
-    const phoneNumber = '9083915443'; // Replace with actual WhatsApp number
+    const phoneNumber = '9933227752'; // Replace with actual WhatsApp number
     const message = encodeURIComponent('Hi! I am interested in Andaman & Nicobar Islands tour packages. Please provide more details.');
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
     window.open(whatsappUrl, '_blank');
   };
 
   const handleFacebookClick = () => {
-    const facebookPageUrl = 'https://www.facebook.com/deeptourandtravels'; // Replace with actual Facebook page URL
+    const facebookPageUrl = 'https://www.facebook.com/probhas.bepari'; // Replace with actual Facebook page URL
     window.open(facebookPageUrl, '_blank');
   };
 
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    toast('📱 We\'re taking bookings through WhatsApp and Facebook! Use the buttons above to contact us directly.', {
+    toast('📱 We\'re taking bookings through WhatsApp,Facebook and Email! Use the buttons above to contact us directly.', {
       duration: 5000,
       style: {
         background: 'linear-gradient(135deg, #0f766e 0%, #0891b2 100%)',
@@ -45,7 +45,7 @@ const Contact = () => {
         </div>
 
         {/* Contact Buttons - Moved to Top */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-2xl mx-auto mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-8">
           <button
             onClick={handleWhatsAppClick}
             className="bg-green-500 hover:bg-green-600 text-white font-semibold py-6 px-8 rounded-2xl transition-all duration-300 flex items-center justify-center space-x-3 transform hover:scale-105 shadow-xl hover:shadow-2xl"
@@ -67,6 +67,17 @@ const Contact = () => {
               <div className="text-sm text-blue-100">Stay updated with us!</div>
             </div>
           </button>
+          
+          <button
+            onClick={() => window.location.href = 'mailto:andamandeeptravel@gmail.com?subject=Andaman Island Tour Inquiry&body=Hi! I am interested in Andaman & Nicobar Islands tour packages. Please provide more details about your services and pricing.'}
+            className="bg-red-500 hover:bg-red-600 text-white font-semibold py-6 px-8 rounded-2xl transition-all duration-300 flex items-center justify-center space-x-3 transform hover:scale-105 shadow-xl hover:shadow-2xl"
+          >
+            <Mail className="h-8 w-8" />
+            <div className="text-left">
+              <div className="text-lg font-bold">Send us an Email</div>
+              <div className="text-sm text-red-100">Quick responses!</div>
+            </div>
+          </button>
         </div>
 
         {/* Booking Notice */}
@@ -77,9 +88,9 @@ const Contact = () => {
               <span className="text-lg font-semibold text-amber-100">Important Notice</span>
             </div>
             <p className="text-white/90 text-lg leading-relaxed">
-              Currently we are taking bookings only via <span className="font-bold text-amber-200">WhatsApp</span> and <span className="font-bold text-amber-200">Facebook</span>. 
+              Currently we are taking bookings only via <span className="font-bold text-amber-200">WhatsApp</span>,<span className="font-bold text-amber-200">Facebook</span> and <span className="font-bold text-amber-200">Email</span>. 
               Bookings through our website will be available soon!
-            </p>
+            </p> 
           </div>
         </div>
 
@@ -91,7 +102,8 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white">Call Us</h3>
-                <p className="text-white/80">+91 98765 43210</p>
+                <p className="text-white/80">+91 9933227752</p>
+                <p className="text-white/80">+91 9474203504</p>
               </div>
             </div>
 
@@ -101,7 +113,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white">Email Us</h3>
-                <p className="text-white/80">info@deeptourandtravels.com</p>
+                <p className="text-white/80">andamandeeptravel@gmail.com</p>
               </div>
             </div>
 
@@ -111,7 +123,7 @@ const Contact = () => {
               </div>
               <div>
                 <h3 className="text-lg font-semibold text-white">Visit Us</h3>
-                <p className="text-white/80">Aberdeen Bazaar, Port Blair, Andaman & Nicobar Islands 744101</p>
+                <p className="text-white/80">Bathu Basti, C.A.R.I. road, Andaman and Nicobar Islands, Sri Vijaypuram, India, 744105</p>
               </div>
             </div>
 
