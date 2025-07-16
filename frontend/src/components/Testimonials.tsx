@@ -1,109 +1,92 @@
-import React, { useState } from 'react';
-import toast from 'react-hot-toast';
-import { Star, Quote, Play, ChevronLeft, ChevronRight, Camera, Video, MessageSquare, Send, User } from 'lucide-react';
+import React, { useEffect, useState } from "react";
+import toast from "react-hot-toast";
+import axios from "axios";
+import {
+  Star,
+  Quote,
+  Play,
+  ChevronLeft,
+  ChevronRight,
+  Camera,
+  Video,
+  MessageSquare,
+  Send,
+  User,
+} from "lucide-react";
 
 const ownerGallery = [
   {
-    type: 'image',
-    url: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Our founder with happy travelers at Radhanagar Beach'
+    type: "image",
+    url: "https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800",
+    caption: "Our founder with happy travelers at Radhanagar Beach",
   },
   {
-    type: 'video',
-    url: 'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Scuba diving experience with our team',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
+    type: "video",
+    url: "https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=800",
+    caption: "Scuba diving experience with our team",
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
   },
   {
-    type: 'image',
-    url: 'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Sunset moments with our island family'
+    type: "image",
+    url: "https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=800",
+    caption: "Sunset moments with our island family",
   },
   {
-    type: 'image',
-    url: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Celebrating successful island adventures'
+    type: "image",
+    url: "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=800",
+    caption: "Celebrating successful island adventures",
   },
   {
-    type: 'video',
-    url: 'https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Behind the scenes of our island tours',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
+    type: "video",
+    url: "https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=800",
+    caption: "Behind the scenes of our island tours",
+    videoUrl: "https://www.youtube.com/embed/dQw4w9WgXcQ",
   },
   {
-    type: 'image',
-    url: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Creating memories at Neil Island'
-  }
+    type: "image",
+    url: "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=800",
+    caption: "Creating memories at Neil Island",
+  },
 ];
 
-const testimonials = [
-  {
-    id: 1,
-    name: 'Priya Sharma',
-    location: 'Mumbai, India',
-    rating: 5,
-    text: 'Deep Tour and Travels made our Andaman honeymoon absolutely magical! The underwater sea walk at Elephant Beach and the sunset at Radhanagar Beach were unforgettable. The owner personally ensured everything was perfect!',
-    image: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400',
-    date: '2 weeks ago'
-  },
-  {
-    id: 2,
-    name: 'Rajesh Kumar',
-    location: 'Delhi, India',
-    rating: 5,
-    text: 'The scuba diving experience at Havelock was incredible! The team arranged everything perfectly - from accommodation to diving certification. The coral reefs are breathtaking! Highly recommend their personalized service.',
-    image: 'https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=400',
-    date: '1 month ago'
-  },
-  {
-    id: 3,
-    name: 'Anita Patel',
-    location: 'Ahmedabad, India',
-    rating: 5,
-    text: 'Traveling solo to Andaman felt completely safe with Deep Tour and Travels. The Cellular Jail light show and Neil Island\'s natural bridge were highlights. The owner\'s attention to detail is remarkable!',
-    image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400',
-    date: '3 weeks ago'
-  },
-  {
-    id: 4,
-    name: 'Vikram Singh',
-    location: 'Jaipur, India',
-    rating: 5,
-    text: 'Best island experience ever! The water sports at Elephant Beach and the mangrove kayaking were amazing. The team\'s local knowledge made all the difference. Will definitely book again!',
-    image: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400',
-    date: '1 week ago'
-  },
-  {
-    id: 5,
-    name: 'Meera Reddy',
-    location: 'Hyderabad, India',
-    rating: 5,
-    text: 'The family package was perfectly planned! Kids loved the glass bottom boat rides and we adults enjoyed the peaceful beaches. Professional service with a personal touch. Exceeded all expectations!',
-    image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400',
-    date: '2 months ago'
-  },
-  {
-    id: 6,
-    name: 'Arjun Nair',
-    location: 'Kochi, India',
-    rating: 5,
-    text: 'Photography tour was exceptional! Got amazing shots of sunrise at Kalapathar Beach and underwater coral life. The owner\'s passion for the islands is infectious. Truly memorable experience!',
-    image: 'https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=400',
-    date: '3 weeks ago'
-  }
-];
+type Testimony = {
+  id: number;
+  name: string;
+  location: string;
+  rating: number;
+  text: string;
+  image: string;
+  date: string;
+};
 
 const Testimonials = () => {
+  const [testimonials, setTestimonials] = useState<Testimony[]>([]);
+  useEffect(() => {
+    try {
+      axios
+        .get<Testimony[]>(
+          "https://andamandeeptourandtravels.onrender.com/testimony"
+        )
+        .then((response) => {
+          setTestimonials(response.data);
+        });
+    }
+    catch (error) {
+      console.log("axios error:", error);
+    }
+    //console.log(testimonials);
+  }, []);
+
   const [currentGalleryIndex, setCurrentGalleryIndex] = useState(0);
   const [showVideoModal, setShowVideoModal] = useState(false);
-  const [currentVideoUrl, setCurrentVideoUrl] = useState('');
+  const [currentVideoUrl, setCurrentVideoUrl] = useState("");
   const [showFeedbackForm, setShowFeedbackForm] = useState(false);
   const [feedbackData, setFeedbackData] = useState({
-    name: '',
-    location: '',
+    name: "",
+    location: "",
     rating: 5,
-    feedback: ''
+    text: "",
+    image: "https://avatar.iran.liara.run/public",
   });
 
   const nextGalleryItem = () => {
@@ -111,7 +94,9 @@ const Testimonials = () => {
   };
 
   const prevGalleryItem = () => {
-    setCurrentGalleryIndex((prev) => (prev - 1 + ownerGallery.length) % ownerGallery.length);
+    setCurrentGalleryIndex(
+      (prev) => (prev - 1 + ownerGallery.length) % ownerGallery.length
+    );
   };
 
   const handleVideoPlay = (videoUrl: string) => {
@@ -121,23 +106,35 @@ const Testimonials = () => {
 
   const handleFeedbackSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success('Thank you for your feedback! We\'ll review it and get back to you soon.', {
-      duration: 4000,
-      style: {
-        background: 'linear-gradient(135deg, #059669 0%, #0891b2 100%)',
-        color: '#fff',
-        padding: '20px',
-        borderRadius: '16px',
-        fontSize: '16px',
-        fontWeight: '600',
-      },
+    toast.success(
+      "Thank you for your feedback! We'll review it and get back to you soon.",
+      {
+        duration: 4000,
+        style: {
+          background: "linear-gradient(135deg, #059669 0%, #0891b2 100%)",
+          color: "#fff",
+          padding: "20px",
+          borderRadius: "16px",
+          fontSize: "16px",
+          fontWeight: "600",
+        },
+      }
+    );
+    setFeedbackData({
+      name: "",
+      location: "",
+      rating: 5,
+      text: "",
+      image: "https://avatar.iran.liara.run/public",
     });
-    setFeedbackData({ name: '', location: '', rating: 5, feedback: '' });
     setShowFeedbackForm(false);
   };
 
   return (
-    <section id="testimonials" className="py-20 bg-gradient-to-br from-gray-50 to-white">
+    <section
+      id="testimonials"
+      className="py-20 bg-gradient-to-br from-gray-50 to-white"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center mb-16">
@@ -145,7 +142,8 @@ const Testimonials = () => {
             Our Island Family
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Experience the magic through our lens and hear from thousands of travelers who've created unforgettable memories with us
+            Experience the magic through our lens and hear from thousands of
+            travelers who've created unforgettable memories with us
           </p>
         </div>
 
@@ -156,29 +154,34 @@ const Testimonials = () => {
               Moments & Experiences with Our Team
             </h3>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              Get a glimpse of the incredible experiences we create and the personal touch that makes every journey special
+              Get a glimpse of the incredible experiences we create and the
+              personal touch that makes every journey special
             </p>
           </div>
 
           {/* Main Gallery Display */}
           <div className="relative mb-8">
             <div className="aspect-video rounded-3xl overflow-hidden shadow-2xl bg-gradient-to-br from-teal-100 to-cyan-100">
-              {ownerGallery[currentGalleryIndex].type === 'image' ? (
-                <img 
+              {ownerGallery[currentGalleryIndex].type === "image" ? (
+                <img
                   src={ownerGallery[currentGalleryIndex].url}
                   alt={ownerGallery[currentGalleryIndex].caption}
                   className="w-full h-full object-cover"
                 />
               ) : (
                 <div className="relative w-full h-full">
-                  <img 
+                  <img
                     src={ownerGallery[currentGalleryIndex].url}
                     alt={ownerGallery[currentGalleryIndex].caption}
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
                     <button
-                      onClick={() => handleVideoPlay(ownerGallery[currentGalleryIndex].videoUrl!)}
+                      onClick={() =>
+                        handleVideoPlay(
+                          ownerGallery[currentGalleryIndex].videoUrl!
+                        )
+                      }
                       className="bg-white/20 backdrop-blur-sm hover:bg-white/30 rounded-full p-6 transition-all duration-300 transform hover:scale-110"
                     >
                       <Play className="h-12 w-12 text-white ml-1" />
@@ -190,7 +193,7 @@ const Testimonials = () => {
                   </div>
                 </div>
               )}
-              
+
               {/* Navigation Arrows */}
               <button
                 onClick={prevGalleryItem}
@@ -207,7 +210,9 @@ const Testimonials = () => {
 
               {/* Caption */}
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
-                <p className="text-white text-lg font-medium">{ownerGallery[currentGalleryIndex].caption}</p>
+                <p className="text-white text-lg font-medium">
+                  {ownerGallery[currentGalleryIndex].caption}
+                </p>
               </div>
 
               {/* Counter */}
@@ -224,22 +229,22 @@ const Testimonials = () => {
                 key={index}
                 onClick={() => setCurrentGalleryIndex(index)}
                 className={`relative aspect-square rounded-xl overflow-hidden transition-all duration-300 ${
-                  index === currentGalleryIndex 
-                    ? 'ring-4 ring-teal-600 scale-105' 
-                    : 'hover:scale-105 hover:shadow-lg'
+                  index === currentGalleryIndex
+                    ? "ring-4 ring-teal-600 scale-105"
+                    : "hover:scale-105 hover:shadow-lg"
                 }`}
               >
-                <img 
+                <img
                   src={item.url}
                   alt={item.caption}
                   className="w-full h-full object-cover"
                 />
-                {item.type === 'video' && (
+                {item.type === "video" && (
                   <div className="absolute inset-0 bg-black/30 flex items-center justify-center">
                     <Play className="h-6 w-6 text-white" />
                   </div>
                 )}
-                {item.type === 'video' && (
+                {item.type === "video" && (
                   <div className="absolute top-1 right-1 bg-red-500 text-white p-1 rounded text-xs">
                     <Video className="h-3 w-3" />
                   </div>
@@ -256,9 +261,10 @@ const Testimonials = () => {
               What Our Island Travelers Say
             </h3>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto mb-8">
-              Real experiences from real travelers who've explored the Andaman & Nicobar Islands with us
+              Real experiences from real travelers who've explored the Andaman &
+              Nicobar Islands with us
             </p>
-            
+
             {/* Add Feedback Button */}
             <button
               onClick={() => setShowFeedbackForm(true)}
@@ -272,15 +278,18 @@ const Testimonials = () => {
           {/* Reviews Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {testimonials.map((testimonial) => (
-              <div 
+              <div
                 key={testimonial.id}
                 className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border border-gray-100"
               >
                 <Quote className="h-8 w-8 text-teal-600 mb-4" />
-                
+
                 <div className="flex items-center mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="h-5 w-5 text-amber-400 fill-current" />
+                    <Star
+                      key={i}
+                      className="h-5 w-5 text-amber-400 fill-current"
+                    />
                   ))}
                 </div>
 
@@ -290,17 +299,23 @@ const Testimonials = () => {
 
                 <div className="flex items-center justify-between">
                   <div className="flex items-center">
-                    <img 
+                    <img
                       src={testimonial.image}
                       alt={testimonial.name}
                       className="w-12 h-12 rounded-full object-cover mr-4"
                     />
                     <div>
-                      <div className="font-semibold text-gray-900">{testimonial.name}</div>
-                      <div className="text-gray-600 text-sm">{testimonial.location}</div>
+                      <div className="font-semibold text-gray-900">
+                        {testimonial.name}
+                      </div>
+                      <div className="text-gray-600 text-sm">
+                        {testimonial.location}
+                      </div>
                     </div>
                   </div>
-                  <div className="text-gray-500 text-sm">{testimonial.date}</div>
+                  <div className="text-gray-500 text-sm">
+                    {testimonial.date}
+                  </div>
                 </div>
               </div>
             ))}
@@ -335,49 +350,66 @@ const Testimonials = () => {
         {showFeedbackForm && (
           <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
             <div className="bg-white rounded-2xl p-8 max-w-md w-full">
-              <h3 className="text-2xl font-bold text-gray-900 mb-6">Share Your Experience</h3>
-              
+              <h3 className="text-2xl font-bold text-gray-900 mb-6">
+                Share Your Experience
+              </h3>
+
               <form onSubmit={handleFeedbackSubmit} className="space-y-6">
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    Your Name
+                  </label>
                   <input
                     type="text"
                     required
                     value={feedbackData.name}
-                    onChange={(e) => setFeedbackData({...feedbackData, name: e.target.value})}
+                    onChange={(e) =>
+                      setFeedbackData({ ...feedbackData, name: e.target.value })
+                    }
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
                     placeholder="Enter your name"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Location</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    Location
+                  </label>
                   <input
                     type="text"
                     required
                     value={feedbackData.location}
-                    onChange={(e) => setFeedbackData({...feedbackData, location: e.target.value})}
+                    onChange={(e) =>
+                      setFeedbackData({
+                        ...feedbackData,
+                        location: e.target.value,
+                      })
+                    }
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500"
                     placeholder="City, State"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Rating</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    Rating
+                  </label>
                   <div className="flex space-x-2">
                     {[1, 2, 3, 4, 5].map((star) => (
                       <button
                         key={star}
                         type="button"
-                        onClick={() => setFeedbackData({...feedbackData, rating: star})}
+                        onClick={() =>
+                          setFeedbackData({ ...feedbackData, rating: star })
+                        }
                         className="focus:outline-none"
                       >
-                        <Star 
+                        <Star
                           className={`h-8 w-8 ${
-                            star <= feedbackData.rating 
-                              ? 'text-amber-400 fill-current' 
-                              : 'text-gray-300'
-                          }`} 
+                            star <= feedbackData.rating
+                              ? "text-amber-400 fill-current"
+                              : "text-gray-300"
+                          }`}
                         />
                       </button>
                     ))}
@@ -385,12 +417,16 @@ const Testimonials = () => {
                 </div>
 
                 <div>
-                  <label className="block text-sm font-medium text-gray-700 mb-2">Your Experience</label>
+                  <label className="block text-sm font-medium text-gray-700 mb-2">
+                    Your Experience
+                  </label>
                   <textarea
                     required
                     rows={4}
-                    value={feedbackData.feedback}
-                    onChange={(e) => setFeedbackData({...feedbackData, feedback: e.target.value})}
+                    value={feedbackData.text}
+                    onChange={(e) =>
+                      setFeedbackData({ ...feedbackData, text: e.target.value })
+                    }
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500 resize-none"
                     placeholder="Tell us about your amazing island experience..."
                   ></textarea>
@@ -407,6 +443,13 @@ const Testimonials = () => {
                   <button
                     type="submit"
                     className="flex-1 bg-teal-600 hover:bg-teal-700 text-white font-semibold py-3 rounded-lg transition-colors duration-200 flex items-center justify-center space-x-2"
+                    onClick={() => {
+                      axios
+                        .post("https://andamandeeptourandtravels.onrender.com/testimony", feedbackData)
+                        .then((respose) => {
+                          console.log("success");
+                        });
+                    }}
                   >
                     <Send className="h-4 w-4" />
                     <span>Submit</span>
