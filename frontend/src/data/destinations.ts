@@ -34,7 +34,7 @@ export const destinations: Destination[] = [
     id: 'havelock-island',
     name: 'Havelock Island (Swaraj Dweep)',
     shortName: 'Havelock Island',
-    image: 'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694843/616d2cfe68158194_7-1_du4i2m.png',
     //price: 'From ₹15,999',
     duration: '4 days',
     rating: 4.9,
@@ -61,12 +61,12 @@ export const destinations: Destination[] = [
     bestTimeToVisit: 'October to May (Peak season: December to February)',
     howToReach: 'Ferry from Port Blair (2.5 hours) or helicopter service (20 minutes)',
     gallery: [
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694843/616d2cfe68158194_7-1_du4i2m.png',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694841/symphony-palms-beach_uxqfcj.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694939/070623095401-1509546151_Underwater-Scuba-diver-explore-and-enjo_tnvzqx.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694840/nemo-beach-havelock-island-andaman_cp92ba.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694836/Havelock-Island_nrxdzs.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694833/5fa3ffda84b6e181_geography_of_havelock_island_eybnct.jpg'
     ],
     videoUrl: 'https://www.youtube.com/embed/aq8UpXPo054?si=f07yG9xYiPNv3sRT&amp',
     facts: {
@@ -140,7 +140,7 @@ export const destinations: Destination[] = [
     id: 'neil-island',
     name: 'Neil Island (Shaheed Dweep)',
     shortName: 'Neil Island',
-    image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752695426/636ab690-a610-4aab-acc3-0450bf2b6098_dam97p_vperfx.jpg',
     //price: 'From ₹12,999',
     duration: '3 days',
     rating: 4.8,
@@ -167,10 +167,10 @@ export const destinations: Destination[] = [
     bestTimeToVisit: 'November to April (Ideal for coral viewing)',
     howToReach: 'Ferry from Port Blair (1.5 hours) or from Havelock Island (1 hour)',
     gallery: [
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752695435/61cc2d135eb15159_shutterstock_1307839717_jdbr2m.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752695425/46671440364_0050af9222_b_ds8yej.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752695436/61c968f271c3b158_k3_vgi6c8.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752695437/WhatsApp-Image-2024-03-23-at-9.29.48-PM-1024x768_swu7gy.jpg'
     ],
     videoUrl: 'https://www.youtube.com/embed/No3aOPjgYRg?si=imfhZdVy7ly3P12O&amp',
     facts: {

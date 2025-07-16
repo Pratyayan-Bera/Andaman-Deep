@@ -5,36 +5,57 @@ import { Star, Quote, Play, ChevronLeft, ChevronRight, Camera, Video, MessageSqu
 const ownerGallery = [
   {
     type: 'image',
-    url: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692706/customers1_vjydfd.jpg',
     caption: 'Our founder with happy travelers at Radhanagar Beach'
   },
   {
     type: 'video',
-    url: 'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Scuba diving experience with our team',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692700/customers4_twz4ql.jpg',
+    caption: 'Our happy customers enjoying meal',
+    videoUrl: 'https://res.cloudinary.com/dnkanjycm/video/upload/v1752692725/customers5_te50my.mp4'
   },
   {
     type: 'image',
-    url: 'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Sunset moments with our island family'
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692698/customers6_l8jut6.jpg',
+    caption: 'Moments of our customers in cellular jail'
   },
   {
     type: 'image',
-    url: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=800',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692703/customers2_ikgi48.jpg',
+    caption: 'Moments of our customers in cellular jail'
+  },
+  {
+    type: 'image',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692694/customers10_zfv4v6.jpg',
+    caption: 'Celebrating successful island adventures'
+  },
+  // {
+  //   type: 'video',
+  //   url: 'https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=800',
+  //   caption: 'Behind the scenes of our island tours',
+  //   videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
+  // },
+  {
+    type: 'image',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692695/customers11_vr3hre.jpg',
+    caption: 'Creating memories at Neil Island'
+  },
+  {
+    type: 'image',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692700/customers7_v7htuy.jpg',
     caption: 'Celebrating successful island adventures'
   },
   {
-    type: 'video',
-    url: 'https://images.pexels.com/photos/697509/pexels-photo-697509.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Behind the scenes of our island tours',
-    videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ'
+    type: 'image',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692697/customers8_xmxqpx.jpg',
+    caption: 'Celebrating successful island adventures'
   },
   {
     type: 'image',
-    url: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=800',
-    caption: 'Creating memories at Neil Island'
-  }
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692697/customers9_mjscsg.jpg',
+    caption: 'Celebrating successful island adventures'
+  },
+  
 ];
 
 const testimonials = [

@@ -31,14 +31,14 @@ const About = () => {
               adventurous diving expeditions, we craft unforgettable island experiences.
             </p>
 
-            <button className="bg-teal-600 hover:bg-teal-700 text-white font-semibold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105">
+            {/* <button className="bg-teal-600 hover:bg-teal-700 text-white font-semibold py-4 px-8 rounded-full transition-all duration-300 transform hover:scale-105">
               Learn More About Us
-            </button>
+            </button> */}
           </div>
 
           <div className="relative">
             <img 
-              src="https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800"
+              src="https://res.cloudinary.com/dnkanjycm/image/upload/v1752692053/probhas_bepari_my5gvv.jpg"
               alt="Andaman Islands team"
               className="rounded-2xl shadow-2xl"
             />
