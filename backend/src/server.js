@@ -10,7 +10,7 @@ const testimonyRoute=require('./routes/testimony')
 const app=express();
 app.use(express.json());
 app.use(cors({
-    origin: 'https://andamandeeptourandtravels.netlify.app',
+    origin: 'https://andamandeeptourandtravels.com',
     credentials: true
 }));
 
