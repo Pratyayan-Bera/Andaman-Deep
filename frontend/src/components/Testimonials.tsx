@@ -21,6 +21,16 @@ const ownerGallery = [
     caption: 'Our founder with happy travelers at Radhanagar Beach'
   },
   {
+    type: 'image',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752864225/WhatsApp_Image_2025-07-19_at_00.10.10_1ea57247_j7cdlh.jpg',
+    caption: 'Celebrating successful island adventures'
+  },
+  {
+    type: 'image',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752864227/WhatsApp_Image_2025-07-19_at_00.09.53_4e9902a9_olq92k.jpg',
+    caption: 'Celebrating successful island adventures'
+  },
+  {
     type: 'video',
     url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752692700/customers4_twz4ql.jpg',
     caption: 'Our happy customers enjoying meal',
