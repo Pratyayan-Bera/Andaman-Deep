@@ -331,7 +331,7 @@ const Testimonials = () => {
                 <div className="flex items-center justify-between">
                   <div className="flex items-center">
                     <img
-                      src={testimonial.image ? testimonial.image : 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752864942/0d64989794b1a4c9d89bff571d3d5842_tbyvbl.jpg'}
+                      src={"https://res.cloudinary.com/dnkanjycm/image/upload/v1752864942/0d64989794b1a4c9d89bff571d3d5842_tbyvbl.jpg"}
                       alt={testimonial.name}
                       className="w-12 h-12 rounded-full object-cover mr-4"
                     />
