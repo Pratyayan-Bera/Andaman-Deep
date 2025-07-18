@@ -10,7 +10,7 @@ const testimonyRoute=require('./routes/testimony')
 const app=express();
 app.use(express.json());
 app.use(cors({
-    origin: 'https://singular-chaja-647fc7.netlify.app/',
+    origin: 'https://andamandeeptourandtravels.netlify.app',
     credentials: true
 }));
 
