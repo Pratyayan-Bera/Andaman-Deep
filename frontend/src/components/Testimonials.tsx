@@ -22,7 +22,7 @@ const ownerGallery = [
   },
   {
     type: 'image',
-    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752864225/WhatsApp_Image_2025-07-19_at_00.10.10_1ea57247_j7cdlh.jpg',
+    url: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752864540/WhatsApp_Image_2025-07-19_at_00.18.26_c8ee10b8_mg4hvq.jpg',
     caption: 'Celebrating successful island adventures'
   },
   {
