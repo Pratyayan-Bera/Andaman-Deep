@@ -36,7 +36,7 @@ export const destinations: Destination[] = [
     shortName: 'Havelock Island',
     image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752694843/616d2cfe68158194_7-1_du4i2m.png',
     //price: 'From ₹15,999',
-    duration: '4 days',
+    duration: '1-2 days',
     rating: 4.9,
     description: 'Famous for Radhanagar Beach, pristine waters, and world-class scuba diving.',
     detailedDescription: 'Havelock Island, officially known as Swaraj Dweep, is the crown jewel of the Andaman Islands. This tropical paradise is renowned for its pristine beaches, crystal-clear turquoise waters, and vibrant coral reefs. The island offers the perfect blend of relaxation and adventure, making it a must-visit destination for beach lovers, diving enthusiasts, and nature seekers.',
@@ -142,7 +142,7 @@ export const destinations: Destination[] = [
     shortName: 'Neil Island',
     image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752695426/636ab690-a610-4aab-acc3-0450bf2b6098_dam97p_vperfx.jpg',
     //price: 'From ₹12,999',
-    duration: '3 days',
+    duration: '1-2 days',
     rating: 4.8,
     description: 'Coral reefs, natural rock formations, and peaceful beaches perfect for relaxation.',
     detailedDescription: 'Neil Island, now officially called Shaheed Dweep, is a serene and picturesque island known for its laid-back atmosphere and natural beauty. This small island is perfect for those seeking tranquility away from crowds, featuring stunning coral reefs, unique rock formations, and some of the most peaceful beaches in the Andaman archipelago.',
@@ -232,7 +232,7 @@ export const destinations: Destination[] = [
     id: 'port-blair',
     name: 'Port Blair',
     shortName: 'Port Blair',
-    image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768868/cellular-jail-port-blair-andaman-and-nicobar-islands-2-attr-hero_vcg59h.jpg',
     //price: 'From ₹8,999',
     duration: '2 days',
     rating: 4.6,
@@ -259,10 +259,15 @@ export const destinations: Destination[] = [
     bestTimeToVisit: 'October to May (Pleasant weather for sightseeing)',
     howToReach: 'Direct flights from major Indian cities or ship from Chennai/Kolkata',
     gallery: [
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768866/w600-h314-p-k-no-nu_sgm3v3.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768941/munda-pahad-chidiya-tapu_dukq6c.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824332/WhatsApp_Image_2025-07-17_at_9.47.36_PM_a2iu8p.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768918/611b9ae21f417105_blog17_j17zrh.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768866/w600-h314-p-k-no-nu_sgm3v3.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768866/1200px-Front_View_of_Cellular_Jail_2C_Port_Blair_jwhfe0.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768866/Cellular_Jail_Museum_4150202_elc0ru.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752768866/f4cqwljolfosa8eapzme_uetsgc.jpg'
+
     ],
     videoUrl: 'https://www.youtube.com/embed/1ThR9JmkFKM?si=q3N6-c2n2a1QY_nT&amp',
     facts: {
@@ -313,7 +318,7 @@ export const destinations: Destination[] = [
     id: 'ross-island',
     name: 'Ross Island',
     shortName: 'Ross Island',
-    image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824879/Ross-Island-FT-1-930x620_q5bjht.jpg',
     //price: 'From ₹6,999',
     duration: '1 day',
     rating: 4.5,
@@ -339,9 +344,13 @@ export const destinations: Destination[] = [
     bestTimeToVisit: 'October to March (Cool and pleasant)',
     howToReach: 'Short boat ride from Port Blair (20 minutes)',
     gallery: [
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824878/5fc1de894fbff159_ross-island-port-blair-andaman_h8muhr.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824884/DEERS_IN_ROSS_ISLAND_IN_ANDAMAN_AND_NICOBAR_ISLAND_f2glef.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824878/Copy-of-Copy-of-Copy-of-1R6A1099-scaled-e1735714885168_m302qq.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824876/mbsp9xeqatjjuuokafwr_kzuhkk.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824877/Port-Blair-Cellular-Jail-1_xw7zdh.png',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824884/2493px-Ross_Island_2C_Andamans_2C_Chital_deer_a2nvfe.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752824876/AVvXsEjZ_oTiED1DYMNFH_Vx9qqsl-i0uwjcQWUiUViqjKuiByuAP3y1A04T58JOL4fNyhb_2rR44dfNearnVopMo0VOD34aYrmyaJCK8EmKO5YJeACh3Bo_aafYTFEpsvEqWCraJ_8G7K8pobSS_j3t3xq.jpg'
     ],
     videoUrl: 'https://www.youtube.com/embed/N6EABIST-0o?si=JULQZF30b6gDiEh9',
     facts: {
@@ -383,7 +392,7 @@ export const destinations: Destination[] = [
     id: 'baratang-island',
     name: 'Baratang Island',
     shortName: 'Baratang Island',
-    image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825353/Baratang-1_gn9e1n.png',
     //price: 'From ₹10,999',
     duration: '2 days',
     rating: 4.7,
@@ -410,10 +419,15 @@ export const destinations: Destination[] = [
     bestTimeToVisit: 'November to April (Dry season for cave exploration)',
     howToReach: 'Road journey from Port Blair (100 km) followed by boat rides',
     gallery: [
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825344/lime-stone-caves_vgnk7v.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825343/0f3bf17458e49d0fda6e6bc524b6dcf8_gypxyp.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825345/Baratag-Island-Travel-Experience-1_weuitb.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825392/Notaprettypicture1_db4ypl.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825435/image_psnqbd.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825351/mud-volcano-at-baratang-islandandamanindia-B1XHHM_ekug3e.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825352/500px-Baratang_mud_volcano_uy4eon.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825344/500px-Baratang_Island_Middle_Strait_entry_point_2C_Andaman_Islands_2C_India_vrtd5n.jpg',
+    
     ],
     videoUrl: 'https://www.youtube.com/embed/6tQ9OAiKNQY?si=0Ho2TnlelZzPo0Jl&amp',
     facts: {
@@ -466,9 +480,9 @@ export const destinations: Destination[] = [
     id: 'diglipur-north-andaman',
     name: 'Diglipur & North Andaman',
     shortName: 'Diglipur',
-    image: 'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=800',
+    image: 'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825839/602684bd036b2188_ross-smith-island_ga7ab0.jpg',
     //price: 'From ₹18,999',
-    duration: '5 days',
+    duration: '2-3 days',
     rating: 4.8,
     description: 'Turtle nesting beaches, Alfred Caves, and untouched natural beauty.',
     detailedDescription: 'Diglipur, located in North Andaman, represents the wild and untouched side of the Andaman Islands. This remote destination offers pristine beaches where sea turtles nest, mysterious caves, and lush tropical forests. It\'s perfect for adventure seekers and nature enthusiasts who want to experience the raw beauty of the islands away from tourist crowds.',
@@ -493,11 +507,12 @@ export const destinations: Destination[] = [
     bestTimeToVisit: 'December to March (Turtle nesting season)',
     howToReach: 'Road journey from Port Blair (280 km, 8-10 hours) or helicopter',
     gallery: [
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1450353/pexels-photo-1450353.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/1320684/pexels-photo-1320684.jpeg?auto=compress&cs=tinysrgb&w=1200',
-      'https://images.pexels.com/photos/2166559/pexels-photo-2166559.jpeg?auto=compress&cs=tinysrgb&w=1200'
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825839/roe-n-smith_ch0c6u.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825890/boat-ride-to-ross-and-smith_zupqzd.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825839/6036510e6f2f2186_turtle-nesting-in-diglipur_zvpmpw.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825889/inside-ross-and-smith-island-diglipur_l38bou.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825890/Ross-Smith-Island-image2-1024x683_j4n4p5.jpg',
+      'https://res.cloudinary.com/dnkanjycm/image/upload/v1752825926/saddle-peak-andaman-tourism-entry-fee-timings-holidays-reviews-header_yk6grf.jpg'
     ],
     videoUrl: 'https://www.youtube.com/embed/SMvMGvEdzyc?si=Nf7ZuM3CqExAUAfj',
     facts: {
