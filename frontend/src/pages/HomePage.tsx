@@ -2,6 +2,7 @@ import React from 'react';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import Destinations from '../components/Destinations';
+import Packages from '../components/Packages';
 import Services from '../components/Services';
 import About from '../components/About';
 import Testimonials from '../components/Testimonials';
@@ -14,6 +15,7 @@ const HomePage = () => {
       <Header />
       <Hero />
       <Destinations />
+      <Packages />
       <Services />
       <About />
       <Testimonials />
