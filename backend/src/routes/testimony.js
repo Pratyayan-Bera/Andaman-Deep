@@ -37,7 +37,7 @@ router.post('/',async(req,res)=>{
         location : testimony.location,
         rating : testimony.rating,
         text : testimony.text,
-        image : testimony.image
+        image : ""
     })
 
     res.json({
