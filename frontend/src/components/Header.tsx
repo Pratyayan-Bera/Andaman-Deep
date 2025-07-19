@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import { Menu, X, Anchor } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -51,14 +51,18 @@ const Header = () => {
             onClick={handleLogoClick}
             className="flex items-center space-x-2 hover:opacity-80 transition-opacity duration-200"
           >
-            <Anchor className={`h-8 w-8 ${isScrolled ? 'text-teal-600' : 'text-white'}`} />
+            <img 
+              src="/andamanlogo.jpg" 
+              alt="Deep Tour & Travels Logo" 
+              className="h-12 w-12 object-contain rounded-full"
+            />
             <span className={`text-2xl font-bold ${isScrolled ? 'text-gray-900' : 'text-white'}`}>
               Deep Tour And Travels
             </span>
           </button>
 
           <nav className="hidden md:flex space-x-8">
-            {['destinations', 'services', 'about', 'testimonials', 'contact'].map((item) => (
+            {['destinations', 'packages', 'services', 'about', 'testimonials', 'contact'].map((item) => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item)}
@@ -89,7 +93,7 @@ const Header = () => {
       {isMenuOpen && (
         <div className="md:hidden bg-white shadow-lg">
           <div className="px-4 py-2 space-y-2">
-            {['destinations', 'services', 'about', 'testimonials', 'contact'].map((item) => (
+            {['destinations', 'packages', 'services', 'about', 'testimonials', 'contact'].map((item) => (
               <button
                 key={item}
                 onClick={() => scrollToSection(item)}
